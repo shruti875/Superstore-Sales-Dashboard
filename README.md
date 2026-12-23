@@ -63,7 +63,7 @@ The Sample Superstore dataset contains retail transaction information, including
 
 ## Live Interactive Dashboard
 
-[View Tableau Public Dashboard]((https://public.tableau.com/app/profile/shruti.vishwakarma8316/viz/SuperstoreSalesPerformanceDashboard_17980498644560/SuperstoreSalesDashboard?publish=yes))
+[View Tableau Public Dashboard](https://public.tableau.com/app/profile/shruti.vishwakarma8316/viz/SuperstoreSalesPerformanceDashboard_17980498644560/SuperstoreSalesDashboard?publish=yes)
 
 ## Conclusion
 
