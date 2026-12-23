@@ -1,2 +1,56 @@
-# Superstore-Sales-Dashboard
-An interactive Tableau dashboard for analyzing Superstore sales, profitability, order volume, regional performance, and product category trends to support data-driven business decisions.
+# Superstore Sales Performance Dashboard
+
+## Project Overview
+
+This project was developed as Task 3 of my Data Analytics Internship at EliteTech Intern.
+
+The objective is to develop an interactive Tableau dashboard that analyzes retail sales, profitability, product categories, and regional performance to support data-driven business decisions.
+
+## Tools and Technologies
+
+- Tableau Public
+- Microsoft Excel
+- Data Visualization
+- Business Intelligence
+- Exploratory Data Analysis
+
+## Dataset
+
+The Sample Superstore dataset contains retail transaction information, including order dates, customer details, product categories, sales, profit, quantity, discounts, and regions.
+
+## Key Performance Indicators
+
+| Metric | Value |
+|---|---:|
+| Total Sales | $2,326,534 |
+| Total Profit | $292,297 |
+| Total Orders | 5,111 |
+| Profit Margin | 12.56% |
+
+## Dashboard Features
+
+- Total Sales KPI
+- Total Profit KPI
+- Total Orders KPI
+- Profit Margin KPI
+- Monthly Sales Trend
+- Category-wise Sales Analysis
+- Region-wise Sales Analysis
+- Interactive Cross-Filters
+- Dynamic KPI Updates
+
+## Calculated Fields
+
+### Profit Margin
+
+`SUM([Profit]) / SUM([Sales])`
+
+### Total Orders
+
+`COUNTD([Order ID])`
+
+### Total Customers
+
+`COUNTD([Customer ID])`
+
+## Key Business
