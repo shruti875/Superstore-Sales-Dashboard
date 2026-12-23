@@ -53,4 +53,24 @@ The Sample Superstore dataset contains retail transaction information, including
 
 `COUNTD([Customer ID])`
 
-## Key Business
+## Key Business Insights
+
+- Technology generates the highest sales among product categories.
+- The West region leads in overall sales.
+- The South region generates the lowest sales and may benefit from targeted sales strategies.
+- Sales fluctuate over time, highlighting the importance of monitoring sales trends.
+- The business achieves an overall profit margin of 12.56%.
+
+## Live Interactive Dashboard
+
+[View Tableau Public Dashboard]([YOUR_TABLEAU_PUBLIC_LINK](https://public.tableau.com/app/profile/shruti.vishwakarma8316/viz/SuperstoreSalesPerformanceDashboard_17980498644560/SuperstoreSalesDashboard?publish=yes))
+
+## Conclusion
+
+The interactive dashboard transforms retail transaction data into meaningful business insights, helping users monitor performance, identify sales opportunities, and make informed decisions.
+
+## Author
+
+**Shruti**
+
+Data Analytics Intern | EliteTech Intern
